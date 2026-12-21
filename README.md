@@ -1,16 +1,26 @@
-## Hi there 👋
+# Francisco Mejías de Matos
 
-<!--
-**franciscomj0901/franciscomj0901** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería Informática, mención en Ciencia de Datos, en la
+Universidad Pablo de Olavide (Sevilla). Antes cursé DAM y Sistemas
+Microinformáticos y Redes.
 
-Here are some ideas to get you started:
+Me interesa la inteligencia artificial y la ciencia de datos. He trabajado
+como desarrollador frontend y como técnico de soporte y redes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyecto destacado
+
+**WearSense** - mi proyecto final de DAM. Detecta prendas de ropa en vídeos
+con IA y muestra productos similares comparando imágenes mediante
+embeddings. Está hecho con React, FastAPI y MongoDB.
+
+- [API](https://github.com/franciscomj0901/WearSense-API)
+- [Frontend](https://github.com/franciscomj0901/WearSense-Front)
+
+## Tecnologías
+
+Python · Java · JavaScript · SQL · React · FastAPI · Spring Boot ·
+MySQL · PostgreSQL · MongoDB · Git · Docker · Linux
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/francisco-mejías-de-matos-826042252)
